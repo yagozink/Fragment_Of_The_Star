@@ -1,0 +1,19 @@
+
+
+ preciso fazer vida do player e tentar fazer cutcenes engraçadas
+ 
+ a estrela acorda no seu mundo paralelo onde não existe nada apenas blocos brancos 
+ 
+ 1 cena - acordadando 
+ 2 cena - vendo seu mundo desabando 
+ 3 cena - preciso correr para fora 
+ 4 cena - inicio do jogo 
+ 
+ quantas telas possui 
+ 
+ 1 - tela inicial titulo do jogo e botão de play 
+ 2 - menu de iniciar um jogo novo e opçoes 
+ 3 - tela 3 jogo 
+ 4 - morte (continuar ou sair para o menu)
+ 
+ 
